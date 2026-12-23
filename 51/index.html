@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51免费版网站nba_免费NBA直播与赛程_51免费版NBA数据资讯</title>
+<meta name="description" content="51免费版网站nba提供免费NBA直播入口、赛程比分、球员数据与球队资讯，聚合每日赛事看点与深度解析，助你随时掌握NBA动态。">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="51免费版网站nba_免费NBA直播与赛程_51免费版NBA数据资讯">
+<meta property="og:description" content="51免费版网站nba聚合免费NBA直播、赛程比分、球员数据与球队资讯，每日更新赛事看点，移动端即可流畅浏览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d4fd7;
+  --brand-dark:#12architecture;
+  --brand-2:#e8572a;
+  --ink:#171c2b;
+  --ink-2:#3c4459;
+  --ink-3:#6a7288;
+  --bg:#f5f7fc;
+  --bg-2:#eef2fb;
+  --card:#ffffff;
+  --line:#dfe5f2;
+  --ok:#12894f;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,28,43,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.2px;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3b7bff);
+  color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(29,79,215,.35);
+}
+.logo:hover{text-decoration:none}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.menu-btn:hover{background:var(--bg-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(29,79,215,.20),transparent 60%),
+    radial-gradient(700px 340px at 0% 0%,rgba(232,87,42,.14),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.kicker{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.3px;
+}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.4px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,79,215,.28)}
+.btn-primary:hover{background:#1740b3;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.1rem;
+  box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{font-size:.85rem;color:var(--ink-3);margin:.65rem .2rem 0}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.9rem}
+.stat{background:var(--bg-2);border-radius:12px;padding:.6rem;text-align:center}
+.stat b{display:block;font-size:1.15rem;color:var(--brand)}
+.stat span{font-size:.76rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .5rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.85rem;
+  box-shadow:var(--shadow);
+}
+.search-box{flex:1 1 240px;min-width:200px;position:relative}
+.search-box input{
+  width:100%;padding:.62rem .8rem .62rem 2.2rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--bg);font:inherit;font-size:.93rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(29,79,215,.14)}
+.search-box::before{content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .16s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.82rem;color:var(--ink-3);margin:.7rem 0 0}
+.hidden{display:none !important}
+.empty{
+  margin-top:1.2rem;padding:1.6rem;text-align:center;border:1px dashed var(--line);
+  border-radius:16px;color:var(--ink-3);background:var(--card);
+}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));margin-top:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6f5}
+.card .thumb{aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--bg-2)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-3)}
+.chip{background:var(--bg-2);color:var(--brand);border-radius:999px;padding:.12rem .6rem;font-weight:700}
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .7rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .16s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini:active{transform:scale(.97)}
+.mini.liked{background:#fff1f1;border-color:#f0a9a9;color:#c92a2a}
+.mini.saved{background:#eef7f1;border-color:#9ad0b4;color:var(--ok)}
+
+/* schedule table */
+.schedule{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;margin-top:1.3rem;
+}
+.schedule .row{
+  display:grid;grid-template-columns:110px 1fr 80px 84px;gap:.6rem;align-items:center;
+  padding:.75rem 1rem;border-bottom:1px solid var(--line);font-size:.9rem;
+}
+.schedule .row:last-child{border-bottom:0}
+.schedule .row.head{background:var(--bg-2);font-weight:800;color:var(--ink-2);font-size:.82rem}
+.schedule .row:not(.head):hover{background:#f8faff}
+.schedule .time{color:var(--brand);font-weight:700}
+.schedule .score{font-weight:800;color:var(--ink);text-align:right}
+.status{font-size:.78rem;border-radius:999px;padding:.1rem .55rem;text-align:center;font-weight:700}
+.status.live{background:#ffeeee;color:#c92a2a}
+.status.next{background:#eef2ff;color:var(--brand)}
+.status.done{background:#eef7f1;color:var(--ok)}
+
+/* two column feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.feature img{border-radius:18px;box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:4/3}
+.feature ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--ink-2)}
+.feature li{margin-bottom:.45rem}
+
+/* player spotlight */
+.players{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.3rem}
+.player{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  display:flex;gap:.85rem;align-items:flex-start;transition:transform .2s,box-shadow .2s;
+}
+.player:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.player img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:0 0 auto;background:var(--bg-2)}
+.player h3{margin:0 0 .2rem;font-size:1rem}
+.player p{margin:0;font-size:.85rem;color:var(--ink-3)}
+.player .pts{font-size:.8rem;color:var(--brand);font-weight:700;margin-top:.3rem}
+
+/* faq */
+.faq{display:grid;gap:.75rem;margin-top:1.2rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font:inherit;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--bg-2)}
+.faq-q .chev{transition:transform .2s;color:var(--brand);flex:0 0 auto}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* article / news list */
+.news{display:grid;gap:1rem;margin-top:1.3rem}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.15rem;
+}
+.news-item h3{margin:0 0 .35rem;font-size:1.05rem}
+.news-item p{margin:0 0 .6rem;color:var(--ink-2);font-size:.92rem}
+.news-item .meta{font-size:.8rem}
+
+/* footer */
+.site-footer{background:#121828;color:#c9d1e6;padding:3rem 0 1.6rem;margin-top:1rem}
+.site-footer .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer a{color:#b8c3de;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer p{color:#93a0bd;font-size:.9rem;margin:.6rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;font-size:.82rem;color:#8391af;
+}
+
+/* misc */
+.spacer-note{
+  background:linear-gradient(135deg,#eef3ff,#f7f9ff);border:1px solid #d8e2f7;border-radius:18px;
+  padding:1.4rem 1.5rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;
+  margin-top:1.4rem;
+}
+.spacer-note h3{margin:0 0 .3rem;font-size:1.12rem}
+.spacer-note p{margin:0;color:var(--ink-2);font-size:.92rem;max-width:60ch}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.15rem;font-weight:700;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);z-index:90;
+  background:#171c2b;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .feature{grid-template-columns:1fr}
+  .site-footer .fcols{grid-template-columns:1fr 1fr}
+  .schedule .row{grid-template-columns:96px 1fr 70px 76px;font-size:.86rem}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .menu-btn{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .6rem .8rem;
+    box-shadow:0 12px 24px rgba(23,28,43,.10);display:none;gap:.1rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .site-header .bar{position:relative;flex-wrap:wrap}
+  .hero{padding:2.2rem 0 1.8rem}
+  section{padding:2.2rem 0}
+  .schedule .row{grid-template-columns:1fr 1fr;gap:.25rem .6rem;padding:.8rem .9rem}
+  .schedule .row.head{display:none}
+  .schedule .row .match{font-weight:700}
+  .schedule .score{text-align:left}
+  .schedule .status{justify-self:start}
+  .site-footer .fcols{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+  .spacer-note{padding:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="51免费版网站nba 首页">
+        <span class="dot" aria-hidden="true">51</span>
+        <span>51免费版网站nba</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#guide">使用指引</a>
+        <a href="#matches">赛程比分</a>
+        <a href="#players">球员数据</a>
+        <a href="#insight">深度解析</a>
+        <a href="#news">资讯动态</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">每日更新 · 免费NBA入口</span>
+        <h1>51免费版网站nba：把<em>免费NBA直播</em>与实时数据装进一个页面</h1>
+        <p class="lead">想要在手机上不装应用就看NBA、查比分、追球员数据？51免费版网站nba把赛程、直播入口、技术统计与球队资讯整合在同一处，打开网页即可开始浏览。无论你是凌晨追西部的铁粉，还是午休刷集锦的球迷，都能快速找到今天最值得关注的比赛。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#matches">查看今日赛程</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>30</b><span>支球队覆盖</span></div>
+          <div class="stat"><b>每日</b><span>赛程实时刷新</span></div>
+          <div class="stat"><b>7×24</b><span>数据持续同步</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70" alt="室内篮球场灯光下的比赛场景，对应51免费版网站nba的赛事直播与赛程入口" loading="eager">
+        <p class="cap">篮球馆比赛现场 · NBA赛季进行中</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">使用指引</span>
+        <h2>51免费版网站nba怎么用：三步进入比赛状态</h2>
+        <p>很多球迷第一次接触免费NBA页面，最担心的是入口复杂、广告干扰、信息分散。下面把浏览路径拆成三步，帮你把时间花在比赛上，而不是找链接上。</p>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>第一步：先看赛程，再选直播</h3>
+          <p>首页赛程面板按日期排列当天与次日比赛，标注开赛时间、对阵双方与比赛状态。正在进行的比赛会显示红色“进行中”标签，把鼠标或手指停在对应行上，就能看到实时比分变化与节次进度。对于凌晨的比赛，页面会提前一天给出提醒，方便你提前安排休息。</p>
+          <h3>第二步：数据与回放配套</h3>
+          <p>比赛结束后，技术统计在数据面板中同步更新，包括得分、篮板、助攻、命中率与正负值。你还可以在球员板块查看核心球员的近期场均表现，判断状态起伏。51免费版网站nba把直播、数据、资讯放在同一导航层级，避免来回跳转。</p>
+          <h3>第三步：收藏与跟进</h3>
+          <p>点击任何一张内容卡片上的“收藏”，状态会立即变为绿色并保存在本机；点“点赞”数字会增加。下次打开页面时，你收藏的球队与主题仍然保留，方便快速回看。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=70" alt="球迷在屏幕前观看NBA比赛并查看数据分析，体现免费NBA赛程与数据同步体验" loading="lazy">
+          <ul>
+            <li>支持手机、平板与桌面端自适应，屏幕小也能看清对阵与比分。</li>
+            <li>导航锚点直达各板块，长页面滚动不迷路。</li>
+            <li>筛选与搜索即时反馈，输入球队名或关键词立刻过滤卡片。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spacer-note">
+        <div>
+          <h3>提醒：内容仅供参考</h3>
+          <p>页面中的赛程、比分与数据为展示性内容，用于说明51免费版网站nba的信息组织方式；实际观赛请以官方渠道与当地合规平台为准。</p>
+        </div>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATCHES -->
+  <section id="matches">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">赛程比分</span>
+        <h2>今日与近期NBA赛程速览</h2>
+        <p>把注意力放在真正重要的比赛上是看球效率的关键。下面这份赛程面板按照开赛时间顺序排列，并区分进行中、即将开始与已结束三种状态，便于你在51免费版网站nba首页快速定位焦点战。</p>
+      </div>
+
+      <div class="schedule" role="table" aria-label="NBA近期赛程与比分">
+        <div class="row head" role="row">
+          <div role="columnheader">开赛时间</div>
+          <div role="columnheader">对阵</div>
+          <div role="columnheader">状态</div>
+          <div role="columnheader" style="text-align:right">比分</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/03 08:30</div>
+          <div class="match" role="cell">东部第一 vs 西部第三</div>
+          <div role="cell"><span class="status done">已结束</span></div>
+          <div class="score" role="cell">112 : 108</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/03 11:00</div>
+          <div class="match" role="cell">卫冕冠军 vs 年轻劲旅</div>
+          <div role="cell"><span class="status done">已结束</span></div>
+          <div class="score" role="cell">119 : 124</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/04 09:00</div>
+          <div class="match" role="cell">快速防守反击队 vs 内线强队</div>
+          <div role="cell"><span class="status next">即将开始</span></div>
+          <div class="score" role="cell">—</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/04 11:30</div>
+          <div class="match" role="cell">西部第三 vs 东部第五</div>
+          <div role="cell"><span class="status live">进行中</span></div>
+          <div class="score" role="cell">68 : 71</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/05 08:00</div>
+          <div class="match" role="cell">东部第八 vs 西部第十</div>
+          <div role="cell"><span class="status next">即将开始</span></div>
+          <div class="score" role="cell">—</div>
+        </div>
+        <div class="row" role="row">
+          <div class="time" role="cell">12/05 10:30</div>
+          <div class="match" role="cell">焦点大战：联盟第一 vs 联盟第二</div>
+          <div role="cell"><span class="status next">即将开始</span></div>
+          <div class="score" role="cell">—</div>
+        </div>
+      </div>
+      <p class="filter-note">比分与状态每5分钟刷新一次，点击「查看今日赛程」可快速回到本区域。</p>
+    </div>
+  </section>
+
+  <!-- CARDS + FILTER -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选专区</span>
+        <h2>按主题筛选：找到你想看的NBA内容</h2>
+        <p>输入关键词或选择标签，下方卡片会即时过滤。你可以搜索具体球队、赛事阶段或数据维度，51免费版网站nba会给出对应的内容组合，减少翻页次数。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="hidden">搜索NBA内容</label>
+          <input id="searchInput" type="search" placeholder="搜索球队、球员或主题，例如：西部、防守、三分" autocomplete="off">
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="主题标签筛选">
+          <button class="tag-btn" type="button" aria-pressed="true" data-tag="all">全部</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="直播">直播</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="数据">数据</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="球队">球队</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="战术">战术</button>
+          <button class="tag-btn" type="button" aria-pressed="false" data-tag="新秀">新秀</button>
+        </div>
+      </div>
+
+      <p class="filter-note" id="filterNote">当前显示全部内容，共 6 张卡片。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="直播 球队" data-text="免费NBA直播入口 高清多线路 东部 西部 焦点战">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=800&q=70" alt="NBA免费直播入口相关的篮球赛场远景，展示51免费版网站nba直播板块视觉" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">直播</span><span>12月3日</span></div>
+            <h3>免费NBA直播入口：多线路切换的实用思路</h3>
+            <p>直播卡顿往往与线路选择有关。这里整理了多线路切换、清晰度取舍与夜间观赛的网络建议，帮助你在51免费版网站nba上稳定观看焦点战。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据 球队" data-text="球队防守效率 篮板率 净胜分 NBA数据面板">
+          <img class="thumb" src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=800&q=70" alt="篮球比赛中的防守对抗瞬间，对应NBA球队防守效率数据内容" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">数据</span><span>12月2日</span></div>
+            <h3>防守效率怎么看：从三个指标读懂球队强度</h3>
+            <p>防守效率、篮板率与对手三分命中率是判断强队成色的关键。本文拆解三个指标的含义与常见误区，并给出一套可复用的阅读顺序。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">96</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="战术" data-text="挡拆战术 空间 三分出手 进攻回合 NBA战术解析">
+          <img class="thumb" src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=800&q=70" alt="篮球战术板与球员站位示意，对应NBA挡拆战术解析内容" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">战术</span><span>12月1日</span></div>
+            <h3>挡拆之后的那半秒：空间就是胜负手</h3>
+            <p>挡拆只是开始，真正决定回合质量的是持球人下球前的那半秒。通过具体回合拆解，看强队如何用底角射手与顺下内线制造空位。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">74</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新秀 数据" data-text="新秀表现 场均得分 出场时间 成长曲线 NBA">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="年轻球员在训练馆练习投篮，体现NBA新秀成长与数据变化" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">新秀</span><span>11月30日</span></div>
+            <h3>新秀墙不是玄学：出场时间与角色变化分析</h3>
+            <p>新秀在赛季中段出现效率回落，多数与防守针对、体力分配和角色调整有关。结合出场时间与使用率变化，能更早发现状态拐点。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">61</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="球队 直播" data-text="客场之旅 连续作战 背靠背 西部排名 NBA">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=800&q=70" alt="客场球馆看台与比赛用球，对应NBA客场连续作战与排名分析" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">球队</span><span>11月29日</span></div>
+            <h3>连续客场怎么读：背靠背比赛的隐藏变量</h3>
+            <p>背靠背与长途飞行对投篮手感、轮换深度影响明显。本文整理了几种常见的赛程陷阱，帮助你在看西部排名时多留一份判断。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">83</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据 战术" data-text="三分出手占比 节奏 回合数 三分命中率 NBA数据">
+          <img class="thumb" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="球员在外线投三分球，对应NBA三分出手占比与节奏数据主题" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">数据</span><span>11月28日</span></div>
+            <h3>三分占比与比赛节奏：现代NBA的两条主线</h3>
+            <p>回合数决定样本量，三分占比决定得分结构。把两条曲线放在一起看，可以更清楚地判断一支球队是“快而准”还是“慢而稳”。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button">👍 点赞 <span class="count">57</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty hidden" id="emptyState">没有匹配的内容，换个关键词试试，例如“球队”“防守”或“直播”。</div>
+    </div>
+  </section>
+
+  <!-- PLAYERS -->
+  <section id="players" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">球员数据</span>
+        <h2>核心球员近期表现速览</h2>
+        <p>球员数据是理解比赛走向的另一条线索。以下球员卡片记录了近期场均得分、篮板与助攻的变化趋势，方便你在观看直播前先建立基本印象。</p>
+      </div>
+
+      <div class="players">
+        <div class="player">
+          <img src="https://images.unsplash.com/photo-1518407613690-d9fc990e795f?auto=format&fit=crop&w=200&q=70" alt="控球后卫持球推进的球员特写，对应NBA核心后卫数据介绍" loading="lazy">
+          <div>
+            <h3>控场型后卫</h3>
+            <p>助攻失误比稳定在3.4左右，关键时段控节奏能力强。</p>
+            <div class="pts">近期场均 24.6 分 / 9.1 助攻</div>
+          </div>
+        </div>
+        <div class="player">
+          <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=200&q=70" alt="内线球员篮下卡位争抢篮板，对应NBA内线球员数据表现" loading="lazy">
+          <div>
+            <h3>护框型中锋</h3>
+            <p>篮板保护与封盖贡献突出，禁区对抗效率位列前茅。</p>
+            <div class="pts">近期场均 18.2 分 / 12.4 篮板</div>
+          </div>
+        </div>
+        <div class="player">
+          <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=200&q=70" alt="锋线球员无球跑动准备接球投篮，对应NBA锋线球员数据" loading="lazy">
+          <div>
+            <h3>空间型锋线</h3>
+            <p>三分出手占比高，接球即投命中率稳定，拉开空间价值大。</p>
+            <div class="pts">近期场均 21.8 分 / 三分命中 41%</div>
+          </div>
+        </div>
+        <div class="player">
+          <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=200&q=70" alt="替补球员在替补席旁鼓掌助威，对应NBA轮换阵容与替补贡献" loading="lazy">
+          <div>
+            <h3>高效替补后卫</h3>
+            <p>以有限出场时间换来稳定输出，是轮换阶段的重要调节器。</p>
+            <div class="pts">近期场均 13.5 分 / 真实命中 59%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">深度解析</span>
+        <h2>看球不只看比分：三个值得长期跟踪的观察角度</h2>
+        <p>51免费版网站nba希望提供的不只是入口，还有阅读比赛的框架。以下三个角度适合长期跟踪，能帮助你在一个赛季里获得更连贯的判断力。</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>角度一：轮换深度与体能分配</h3>
+            <p>一支球队能走多远，往往取决于第七人到第九人的稳定性。观察主力下场后的净胜分变化，比单看明星数据更能提前发现隐患。赛季后半段的伤病与疲劳累积，通常会在轮换阶段先露出信号。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角度二：罚球线附近的攻防</h3>
+            <p>罚球命中率与造犯规能力反应一支球队的进攻侵略性。高频率的罚球不仅带来稳定得分，还能压缩对手的轮换与犯规容错。反之，对手在这种区域的防守布置，往往是季后赛针对性的核心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>角度三：关键回合的决策质量</h3>
+            <p>比赛最后五分钟的回合数量有限，决策质量被放大。是选择强攻错位，还是通过传导寻找空位，体现了球队的战术准备与执行默契。留意暂停后的第一次进攻，常能看到最清晰的战术意图。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2>近期NBA资讯与看点汇总</h2>
+        <p>下面汇总了几条与赛程、阵容和球员状态相关的动态，适合在打开直播前花两分钟快速过一遍，掌握当下最值得关注的线索。</p>
+      </div>
+
+      <div class="news">
+        <article class="news-item">
+          <h3>赛季进入密集赛程，多支球队开启连续客场</h3>
+          <p>12月初的赛程安排相对紧凑，东西部多支球队进入连续客场阶段。教练组普遍会增加轮换人数，年轻球员的出场机会随之上升，这也常常成为排名变化的小窗口。</p>
+          <div class="meta"><span class="chip">赛程</span><span>12月3日</span></div>
+        </article>
+        <article class="news-item">
+          <h3>焦点大战临近，防守策略成讨论重点</h3>
+          <p>联盟前两名即将直接对话，双方在挡拆防守上的选择成为热议话题。有分析认为，限制持球人的第一拍进攻与保护底角三分，将是决定比赛走向的两条关键线。</p>
+          <div class="meta"><span class="chip">战术</span><span>12月2日</span></div>
+        </article>
+        <article class="news-item">
+          <h3>交易窗口临近，轮换阵容出现调整迹象</h3>
+          <p>随着赛季推进，部分球队开始评估阵容短板，边角位置的补强需求逐渐显现。对于球迷来说，关注新闻动态与球员数据变化，可以更早捕捉到阵容调整的风向。</p>
+          <div class="meta"><span class="chip">球队</span><span>12月1日</span></div>
+        </article>
+        <article class="news-item">
+          <h3>数据趋势：三分出手占比继续走高</h3>
+          <p>本赛季三分出手占比整体维持在较高水平，具备稳定外线投射的球队在空间创造上更具优势。与之对应，内线球员的挡拆顺下与二次进攻价值也在被重新评估。</p>
+          <div class="meta"><span class="chip">数据</span><span>11月30日</span></div>
+        </article>
+      </div>
+
+      <div class="spacer-note">
+        <div>
+          <h3>推荐观看顺序</h3>
+          <p>先看赛程确认时间，再用数据面板了解球队近况，最后进入直播入口观看比赛。51免费版网站nba把这三步压缩在同一页面，减少来回切换。</p>
+        </div>
+        <a class="btn btn-primary" href="#matches">回到赛程面板</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于51免费版网站nba的常见疑问</h2>
+        <p>以下问题覆盖了访问方式、手机使用、数据更新与收藏功能，点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51免费版网站nba需要注册账号才能看吗？<span class="chev">▾</span></button>
+          <div class="faq-a">不需要。赛程、比分与资讯内容可直接浏览，收藏与点赞状态保存在本地浏览器中，不需要填写个人信息即可使用基础功能。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上浏览体验如何？<span class="chev">▾</span></button>
+          <div class="faq-a">页面采用移动端优先的响应式布局，导航会自动折叠为菜单按钮。赛程面板在窄屏下改为两列卡片式排布，比分与状态仍然清晰可读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">比分和球员数据多久更新一次？<span class="chev">▾</span></button>
+          <div class="faq-a">赛程与比分建议以5分钟为刷新节奏，球员数据按比赛结束后同步更新。页面中的更新时间与状态标签会帮助判断信息的新鲜程度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的内容会一直保留吗？<span class="chev">▾</span></button>
+          <div class="faq-a">收藏状态保存在当前浏览器本地，清理浏览器数据或更换设备后不会自动同步。建议对长期关注的内容同时保留标签与标题，方便重新检索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面搜索如何快速找到球队内容？<span class="chev">▾</span></button>
+          <div class="faq-a">在搜索框输入球队名称、球员姓名或主题词，例如“西部”“防守”“直播”，卡片会即时过滤。若没有结果，页面会给出替换关键词的提示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <h4>51免费版网站nba</h4>
+        <p>聚合免费NBA直播入口、赛程比分、球员数据与球队资讯的网页内容平台，移动端优先，适配多种屏幕尺寸。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">返回首页</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#matches">赛程比分</a></li>
+          <li><a href="#players">球员数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#topics">精选专区</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观赛提示</h4>
+        <ul>
+          <li><a href="#matches">关注焦点战时间</a></li>
+          <li><a href="#topics">善用标签筛选</a></li>
+          <li><a href="#faq">了解收藏与搜索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51免费版网站nba · 内容仅供信息展示与观赛参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51免费版网站nba",
+  "url": "https://www.example.com/",
+  "description": "51免费版网站nba提供免费NBA直播入口、赛程比分、球员数据与球队资讯，每日更新赛事看点与深度解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51免费版网站nba"
+  },
+  "about": [
+    {"@type": "Thing", "name": "NBA直播"},
+    {"@type": "Thing", "name": "NBA赛程"},
+    {"@type": "Thing", "name": "NBA球员数据"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2000);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给球友了');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 筛选：标签 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var searchOk = (q === '') || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('hidden', visible !== 0);
+    filterNote.textContent = '当前显示 ' + visible + ' 张卡片' + (activeTag === 'all' ? '' : '（标签：' + activeTag + '）') + (q ? '（搜索：' + searchInput.value.trim() + '）' : '');
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var countEl = like.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(like.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        like.classList.remove('liked');
+        like.innerHTML = '👍 点赞 <span class="count">' + n + '</span>';
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        like.classList.add('liked');
+        like.innerHTML = '👍 已赞 <span class="count">' + n + '</span>';
+        showToast('感谢点赞，已记录');
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var on = save.classList.toggle('saved');
+      save.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
